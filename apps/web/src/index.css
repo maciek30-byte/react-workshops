@@ -1,1 +1,13 @@
 @import "tailwindcss";
+@theme {
+    --breakpoint-sm: 520px;
+    --breakpoint-lg: 976px;
+
+    --color-highlight: #6202FF;
+    --font-poppins: 'Poppins', sans-serif;
+
+    --text-4xl: 2.625rem;
+    --text-4xl--line-height: 1.15;
+    --text-5xl: 3.375rem;
+    --text-5xl--line-height: 1;
+}
